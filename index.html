@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1 id="name">Loading…</h1>
+      <p id="official-url" class="official-url"></p>
+      <div class="actions">
+        <button id="export-pdf" class="print-button" type="button" title="Export this CV to PDF">Export PDF</button>
+      </div>
+
+      <section class="contact">
+        <div class="contact-block">
+          <h2 class="section-title">Contact</h2>
+          <ul id="emails" class="email-list"></ul>
+        </div>
+
+        <div class="contact-block">
+          <h2 class="section-title">Phone</h2>
+          <p id="cellphone" class="cellphone"></p>
+        </div>
+      </section>
+
+      <section class="address-block">
+        <h2 class="section-title">Address</h2>
+        <p id="address" class="address"></p>
+      </section>
+    </header>
+
+    <section class="experience-section">
+      <h2 class="section-title">Experience</h2>
+      <div id="experience-list" class="experience-list"></div>
+    </section>
+    <section class="education-section">
+      <h2 class="section-title">Education</h2>
+      <div id="education-list" class="education-list"></div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
