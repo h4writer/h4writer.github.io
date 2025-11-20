@@ -10,6 +10,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // If no passphrase provided, show a friendly notice and skip loading
+  if (!passphrase) {
+    const nameEl = document.getElementById('name');
+    if (nameEl) {
+      nameEl.textContent = 'This CV is hidden behind a passphrase. Please reach out to me to get my CV.';
+    }
+  
+    // Remove sections that would be empty without decrypted data
+    exportBtn.remove();
+    document.querySelectorAll('.contact, .address-block, .experience-section, .education-section').forEach((el) => el.remove());
+    return;
+  }
+
   fetch('cv.enc.json', { cache: 'no-cache' })
     .then((res) => {
       if (!res.ok) throw new Error(`Failed to load encrypted CV: ${res.status}`);
